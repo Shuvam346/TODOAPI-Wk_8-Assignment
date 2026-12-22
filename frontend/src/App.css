@@ -1,0 +1,66 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    background: #f4f5f7;
+}
+
+.auth-card,
+.dashboard {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.auth-card {
+    max-width: 380px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.card.done h3 {
+    text-decoration: line-through;
+    opacity: .6;
+}
+
+.error-bar {
+    background: #fde2e2;
+    color: #8a1c1c;
+    padding: .6rem 1rem;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.skeleton {
+    height: 140px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #e3e5e8 25%, #f1f2f4 50%, #e3e5e8 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+    to {
+        background-position: -200% 0;
+    }
+}
